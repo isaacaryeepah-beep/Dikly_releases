@@ -1,7 +1,7 @@
 {
-  "version": "0.3.26",
-  "url": "https://raw.githubusercontent.com/isaacaryeepah-beep/Dikly_releases/main/ttu-iams/TTU-IAMS-web-0.3.26.zip",
-  "checksum": "e8c532ff0c5e23ac8370059a100a8ea320cfcd44421ad6a43849ef37387f42b3",
+  "version": "0.3.27",
+  "url": "https://raw.githubusercontent.com/isaacaryeepah-beep/Dikly_releases/main/ttu-iams/TTU-IAMS-web-0.3.27.zip",
+  "checksum": "d08d520b2c9b607ff244413f4d8d73c8dd5973599dda833938ab8530e2c090a7",
   "minNative": 38,
-  "builtAt": "2026-12-04T19:30:12.781Z"
+  "builtAt": "2026-12-04T19:44:28.626Z"
 }
