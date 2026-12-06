@@ -1,10 +1,10 @@
 {
   "name": "TTU IAN",
   "platform": "android",
-  "version": "0.3.35-debug",
+  "version": "0.3.38-debug",
   "file": "TTU-IAMS.apk",
-  "sizeBytes": 25014263,
-  "sha256": "721bd537ea938076cc0e0cbe5b97b35e8611a5b86dc42dd35b05597cf97f7bfa",
-  "builtAt": "2026-12-06T02:59:59Z",
-  "size": 25014263
+  "sizeBytes": 24962587,
+  "sha256": "eb440cc103db534c36c8aac9cdd77f57cc9872cb5cfde38616e70e1c8b41df41",
+  "builtAt": "2026-12-06T03:16:57Z",
+  "size": 24962587
 }
