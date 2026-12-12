@@ -10,6 +10,16 @@
       "releaseDate": "2026-12-12",
       "notes": "Fixes updating from inside the app. Includes the lock screen player.",
       "mandatory": false
+    },
+    "windows": {
+      "version": "1.0.0",
+      "file": "playme/windows/PLAY-ME-1.0.0.exe",
+      "sha256": "b1daeecff5e8dd725c85db08de9a639012cfe2583c9191f6c0ff3cc23290aeb5",
+      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.0/PLAY-ME-1.0.0.exe",
+      "size": 120568201,
+      "releaseDate": "2026-12-12",
+      "notes": "First Windows release of PLAY ME.",
+      "mandatory": false
     }
   },
   "history": [
