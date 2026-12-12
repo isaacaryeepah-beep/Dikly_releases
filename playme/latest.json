@@ -2,15 +2,22 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "1.0",
-      "versionCode": 1,
-      "file": "playme/android/PLAY-ME-1.0.apk",
-      "sha256": "1f76d90d57d3906a86c3d846d028b9a179058ec88ba6f063a7db97d4d519d62b",
-      "size": 5428470,
+      "version": "1.1",
+      "versionCode": 2,
+      "file": "playme/android/PLAY-ME-1.1.apk",
+      "sha256": "e65b6459c3761cef1ff526ab8565425ea91deb811467a17e3d24e360f71614e8",
+      "size": 5436942,
       "releaseDate": "2026-12-12",
-      "notes": "First release",
+      "notes": "Lock screen player: see what is playing and use play, pause, next and back from the lock screen.",
       "mandatory": false
     }
   },
-  "history": []
+  "history": [
+    {
+      "platform": "android",
+      "version": "1.0",
+      "releaseDate": "2026-12-12",
+      "notes": "First release"
+    }
+  ]
 }
