@@ -1,0 +1,16 @@
+{
+  "app": "PLAY ME",
+  "platforms": {
+    "android": {
+      "version": "1.0",
+      "versionCode": 1,
+      "file": "playme/android/PLAY-ME-1.0.apk",
+      "sha256": "1f76d90d57d3906a86c3d846d028b9a179058ec88ba6f063a7db97d4d519d62b",
+      "size": 5428470,
+      "releaseDate": "2026-12-12",
+      "notes": "First release",
+      "mandatory": false
+    }
+  },
+  "history": []
+}
