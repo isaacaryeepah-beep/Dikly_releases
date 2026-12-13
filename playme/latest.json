@@ -13,18 +13,24 @@
       "graceDays": 7
     },
     "windows": {
-      "version": "1.0.1",
-      "file": "playme/windows/PLAY-ME-1.0.1.exe",
-      "sha256": "981526877ff558cc8dd191d0d3e07d683b8d71a2636788eeff06d7c92c2be760",
-      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.1/PLAY-ME-1.0.1.exe",
-      "size": 120568726,
+      "version": "1.0.2",
+      "file": "playme/windows/PLAY-ME-1.0.2.exe",
+      "sha256": "f032ced9f0a53d88ba4b4e3c8167c12f338f271b6002e62243a7a1d4238a7dda",
+      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.2/PLAY-ME-1.0.2.exe",
+      "size": 120568715,
       "releaseDate": "2026-12-13",
-      "notes": "Desktop notice when an update is waiting, taskbar progress while downloading, and the new update screen.",
+      "notes": "The window now opens in your chosen theme colour, with no white flash in dark mode.",
       "mandatory": false,
       "graceDays": 7
     }
   },
   "history": [
+    {
+      "platform": "windows",
+      "version": "1.0.1",
+      "releaseDate": "2026-12-13",
+      "notes": "Desktop notice when an update is waiting, taskbar progress while downloading, and the new update screen."
+    },
     {
       "platform": "windows",
       "version": "1.0.0",
