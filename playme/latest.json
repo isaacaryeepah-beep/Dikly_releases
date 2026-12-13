@@ -13,17 +13,24 @@
       "graceDays": 7
     },
     "windows": {
-      "version": "1.0.0",
-      "file": "playme/windows/PLAY-ME-1.0.0.exe",
-      "sha256": "b1daeecff5e8dd725c85db08de9a639012cfe2583c9191f6c0ff3cc23290aeb5",
-      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.0/PLAY-ME-1.0.0.exe",
-      "size": 120568201,
-      "releaseDate": "2026-12-12",
-      "notes": "First Windows release of PLAY ME.",
-      "mandatory": false
+      "version": "1.0.1",
+      "file": "playme/windows/PLAY-ME-1.0.1.exe",
+      "sha256": "981526877ff558cc8dd191d0d3e07d683b8d71a2636788eeff06d7c92c2be760",
+      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.1/PLAY-ME-1.0.1.exe",
+      "size": 120568726,
+      "releaseDate": "2026-12-13",
+      "notes": "Desktop notice when an update is waiting, taskbar progress while downloading, and the new update screen.",
+      "mandatory": false,
+      "graceDays": 7
     }
   },
   "history": [
+    {
+      "platform": "windows",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-12",
+      "notes": "First Windows release of PLAY ME."
+    },
     {
       "platform": "android",
       "version": "1.3",
