@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "1.4",
-      "versionCode": 5,
-      "file": "playme/android/PLAY-ME-1.4.apk",
-      "sha256": "61e277113187f0f89d275ce5671d9850cf1968b5e766937507b424d7b6920b18",
-      "size": 5584398,
+      "version": "1.5",
+      "versionCode": 6,
+      "file": "playme/android/PLAY-ME-1.5.apk",
+      "sha256": "e30afb66e1535b4d074f81ef5eb7c218a92c4414419abd9989363f8cf43b9c8d",
+      "size": 5609133,
       "releaseDate": "2026-12-13",
-      "notes": "New update screen: see what is new, a real progress bar, and Remind Me Later. Updates are now more reliable.",
+      "notes": "You can now save and share the pictures you make (share cards and lyric cards) straight from the app.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "1.4",
+      "releaseDate": "2026-12-13",
+      "notes": "New update screen: see what is new, a real progress bar, and Remind Me Later. Updates are now more reliable."
+    },
     {
       "platform": "windows",
       "version": "1.0.1",
