@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "2.1",
-      "versionCode": 12,
-      "file": "playme/android/PLAY-ME-2.1.apk",
-      "sha256": "c840f0e1a0ee47bd7273d0d95b20aa690534e0f6e55a65acc5fcc12a9f62d828",
+      "version": "2.2",
+      "versionCode": 13,
+      "file": "playme/android/PLAY-ME-2.2.apk",
+      "sha256": "b674dfc06330de5afaf1d887f37ff5325f6deb2826afb39bd3c8f236574cba30",
       "size": 5621421,
       "releaseDate": "2026-12-14",
-      "notes": "Choosing a song in the app now tells us exactly why a file cannot be read, and tries more ways to open it.",
+      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "2.1",
+      "releaseDate": "2026-12-14",
+      "notes": "Choosing a song in the app now tells us exactly why a file cannot be read, and tries more ways to open it."
+    },
     {
       "platform": "android",
       "version": "2.0",
