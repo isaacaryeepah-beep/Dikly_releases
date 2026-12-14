@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "1.9",
-      "versionCode": 10,
-      "file": "playme/android/PLAY-ME-1.9.apk",
-      "sha256": "90be8f727b911ab58eee1c741c87e45e8dd63638f066f40051bfca497d75d8ca",
+      "version": "2.0",
+      "versionCode": 11,
+      "file": "playme/android/PLAY-ME-2.0.apk",
+      "sha256": "c2154dfa8609320c65abf16f7b838e90fa26ae72b8e4cf5dec81fa757a2c189d",
       "size": 5617325,
       "releaseDate": "2026-12-14",
-      "notes": "Adds an Upload in your browser link in Artist Studio, and better reports when Android stops the app.",
+      "notes": "Choosing and uploading songs and cover pictures now works inside the app itself, so it no longer closes on some tablets.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "1.9",
+      "releaseDate": "2026-12-14",
+      "notes": "Adds an Upload in your browser link in Artist Studio, and better reports when Android stops the app."
+    },
     {
       "platform": "android",
       "version": "1.8",
