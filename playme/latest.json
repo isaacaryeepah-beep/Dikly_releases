@@ -13,18 +13,24 @@
       "graceDays": 7
     },
     "windows": {
-      "version": "1.0.3",
-      "file": "playme/windows/PLAY-ME-1.0.3.exe",
-      "sha256": "556d400912b5d5c37e413cb0716adecbea0a14f5c59b4b1745503c06672f5021",
-      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.3/PLAY-ME-1.0.3.exe",
-      "size": 120568562,
+      "version": "1.0.4",
+      "file": "playme/windows/PLAY-ME-1.0.4.exe",
+      "sha256": "8885d35295595ee02fd0b00a02f0da450efcb4f223e7fef9c4e62cdee702e477",
+      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.4/PLAY-ME-1.0.4.exe",
+      "size": 120568941,
       "releaseDate": "2026-12-14",
-      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once.",
+      "notes": "Easier player buttons, no more zooming, Continue listening, reviews and a cleaner More page.",
       "mandatory": false,
       "graceDays": 7
     }
   },
   "history": [
+    {
+      "platform": "windows",
+      "version": "1.0.3",
+      "releaseDate": "2026-12-14",
+      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once."
+    },
     {
       "platform": "android",
       "version": "2.2",
