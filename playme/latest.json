@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "2.0",
-      "versionCode": 11,
-      "file": "playme/android/PLAY-ME-2.0.apk",
-      "sha256": "c2154dfa8609320c65abf16f7b838e90fa26ae72b8e4cf5dec81fa757a2c189d",
-      "size": 5617325,
+      "version": "2.1",
+      "versionCode": 12,
+      "file": "playme/android/PLAY-ME-2.1.apk",
+      "sha256": "c840f0e1a0ee47bd7273d0d95b20aa690534e0f6e55a65acc5fcc12a9f62d828",
+      "size": 5621421,
       "releaseDate": "2026-12-14",
-      "notes": "Choosing and uploading songs and cover pictures now works inside the app itself, so it no longer closes on some tablets.",
+      "notes": "Choosing a song in the app now tells us exactly why a file cannot be read, and tries more ways to open it.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "2.0",
+      "releaseDate": "2026-12-14",
+      "notes": "Choosing and uploading songs and cover pictures now works inside the app itself, so it no longer closes on some tablets."
+    },
     {
       "platform": "android",
       "version": "1.9",
