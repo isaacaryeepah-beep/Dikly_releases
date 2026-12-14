@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "1.6",
-      "versionCode": 7,
-      "file": "playme/android/PLAY-ME-1.6.apk",
-      "sha256": "f38ea67590e46aee0fa2d1e8da788a0c3fe5251881b8bf935818680c946eadee",
+      "version": "1.7",
+      "versionCode": 8,
+      "file": "playme/android/PLAY-ME-1.7.apk",
+      "sha256": "74452f448e0b30e6c9bbd22c3bd631547a60a07fd85c8c0c1d264531090eb626",
       "size": 5613229,
-      "releaseDate": "2026-12-13",
-      "notes": "Fixes the app closing when you pick a song to upload, and keeps the app open if something goes wrong.",
+      "releaseDate": "2026-12-14",
+      "notes": "Better reporting of why the app stopped, so we can fix the upload crash.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "1.6",
+      "releaseDate": "2026-12-13",
+      "notes": "Fixes the app closing when you pick a song to upload, and keeps the app open if something goes wrong."
+    },
     {
       "platform": "android",
       "version": "1.5",
