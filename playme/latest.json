@@ -13,18 +13,24 @@
       "graceDays": 7
     },
     "windows": {
-      "version": "1.0.2",
-      "file": "playme/windows/PLAY-ME-1.0.2.exe",
-      "sha256": "f032ced9f0a53d88ba4b4e3c8167c12f338f271b6002e62243a7a1d4238a7dda",
-      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.2/PLAY-ME-1.0.2.exe",
-      "size": 120568715,
-      "releaseDate": "2026-12-13",
-      "notes": "The window now opens in your chosen theme colour, with no white flash in dark mode.",
+      "version": "1.0.3",
+      "file": "playme/windows/PLAY-ME-1.0.3.exe",
+      "sha256": "556d400912b5d5c37e413cb0716adecbea0a14f5c59b4b1745503c06672f5021",
+      "url": "https://github.com/isaacaryeepah-beep/Dikly_releases/releases/download/windows-v1.0.3/PLAY-ME-1.0.3.exe",
+      "size": 120568562,
+      "releaseDate": "2026-12-14",
+      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once.",
       "mandatory": false,
       "graceDays": 7
     }
   },
   "history": [
+    {
+      "platform": "windows",
+      "version": "1.0.2",
+      "releaseDate": "2026-12-13",
+      "notes": "The window now opens in your chosen theme colour, with no white flash in dark mode."
+    },
     {
       "platform": "android",
       "version": "2.1",
