@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "2.2",
-      "versionCode": 13,
-      "file": "playme/android/PLAY-ME-2.2.apk",
-      "sha256": "b674dfc06330de5afaf1d887f37ff5325f6deb2826afb39bd3c8f236574cba30",
-      "size": 5621421,
+      "version": "2.3",
+      "versionCode": 14,
+      "file": "playme/android/PLAY-ME-2.3.apk",
+      "sha256": "b01b3fde84c634726db007f4e63fe744907e882e26d83fe1d1e9c525c096c2ca",
+      "size": 5711533,
       "releaseDate": "2026-12-14",
-      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once.",
+      "notes": "Easier player buttons, no more zooming on phones, Continue listening, reviews and a cleaner More page.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "2.2",
+      "releaseDate": "2026-12-14",
+      "notes": "PLAYY MEE now lives at playymee.com. You will be asked to log in once."
+    },
     {
       "platform": "windows",
       "version": "1.0.2",
