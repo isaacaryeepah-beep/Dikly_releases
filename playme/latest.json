@@ -2,13 +2,13 @@
   "app": "PLAY ME",
   "platforms": {
     "android": {
-      "version": "2.3",
-      "versionCode": 14,
-      "file": "playme/android/PLAY-ME-2.3.apk",
-      "sha256": "b01b3fde84c634726db007f4e63fe744907e882e26d83fe1d1e9c525c096c2ca",
+      "version": "2.4",
+      "versionCode": 15,
+      "file": "playme/android/PLAY-ME-2.4.apk",
+      "sha256": "944f76fb7e1acddd91fc0559efd84d82af57edbe316a761e647af2168950a173",
       "size": 5711533,
-      "releaseDate": "2026-12-14",
-      "notes": "Easier player buttons, no more zooming on phones, Continue listening, reviews and a cleaner More page.",
+      "releaseDate": "2026-12-15",
+      "notes": "Fixes the lock screen player sometimes failing to start on slower tablets.",
       "mandatory": false,
       "graceDays": 7
     },
@@ -25,6 +25,12 @@
     }
   },
   "history": [
+    {
+      "platform": "android",
+      "version": "2.3",
+      "releaseDate": "2026-12-14",
+      "notes": "Easier player buttons, no more zooming on phones, Continue listening, reviews and a cleaner More page."
+    },
     {
       "platform": "windows",
       "version": "1.0.3",
